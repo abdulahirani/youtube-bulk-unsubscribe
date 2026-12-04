@@ -17,5 +17,5 @@ Full description: SAME as chrome.txt full description above.
 Category: Productivity
 Data collection: None — declare "none" in data_collection_permissions.
 Privacy policy URL: https://abdulahirani.github.io/youtube-bulk-unsubscribe/privacy-policy.html
-Support email: [YOUR EMAIL HERE]
+Support email: business.gundkatira@gmail.com
 Screenshots: same 5 files, 1280x800 recommended.

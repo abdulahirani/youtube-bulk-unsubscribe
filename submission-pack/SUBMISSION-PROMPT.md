@@ -120,7 +120,7 @@ no account details, no analytics, no tracking, no ads. Privacy policy file:
 (GitHub Pages free hai) aur woh URL store mein dalo. `https://abdulahirani.github.io/youtube-bulk-unsubscribe/privacy-policy.html`
 
 ### Support email / website
-`[YOUR EMAIL HERE]` — ye field khali mat chhoro, store is ke bina submit nahi hone dega.
+`business.gundkatira@gmail.com` — ye field khali mat chhoro, store is ke bina submit nahi hone dega.
 
 ---
 

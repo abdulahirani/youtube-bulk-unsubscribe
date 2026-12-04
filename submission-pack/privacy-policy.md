@@ -36,4 +36,4 @@ extension update.
 
 ## Contact
 
-Support: via the store listing for this extension.
+Support: business.gundkatira@gmail.com

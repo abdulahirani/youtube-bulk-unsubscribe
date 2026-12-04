@@ -39,7 +39,7 @@ Permission justifications:
 
 Data collection: NONE. No personal data, no browsing history, no analytics, no tracking, no ads.
 Privacy policy URL: https://abdulahirani.github.io/youtube-bulk-unsubscribe/privacy-policy.html
-Support email: [YOUR EMAIL HERE]
+Support email: business.gundkatira@gmail.com
 
 Screenshots (in assets/): screenshot-1-popup.png to screenshot-5-free.png — all 1280x800
 Store icon: icons/icon128.png (128x128)

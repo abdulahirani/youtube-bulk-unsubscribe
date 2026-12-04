@@ -117,7 +117,7 @@ To unsubscribe from multiple YouTube channels from the user's Subscriptions page
 **We collect nothing.** No personal data, no browsing history, no watch history,
 no account details, no analytics, no tracking, no ads. Privacy policy file:
 `submission-pack/privacy-policy.md` — isko kisi public URL par host karo
-(GitHub Pages free hai) aur woh URL store mein dalo. `[YOUR PRIVACY URL HERE]`
+(GitHub Pages free hai) aur woh URL store mein dalo. `https://abdulahirani.github.io/youtube-bulk-unsubscribe/privacy-policy.html`
 
 ### Support email / website
 `[YOUR EMAIL HERE]` — ye field khali mat chhoro, store is ke bina submit nahi hone dega.

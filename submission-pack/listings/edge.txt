@@ -14,6 +14,6 @@ Unsubscribe from many YouTube channels at once — tick, Start, done one by one.
 Full description: SAME as chrome.txt full description above.
 
 Single purpose, permissions, data collection: SAME as chrome.txt.
-Privacy policy URL: [YOUR PRIVACY URL HERE]
+Privacy policy URL: https://abdulahirani.github.io/youtube-bulk-unsubscribe/privacy-policy.html
 Support email: [YOUR EMAIL HERE]
 Screenshots: same 5 files, 1280x800 (Edge also accepts 640x480, up to 6)

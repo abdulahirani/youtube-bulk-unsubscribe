@@ -38,7 +38,7 @@ Permission justifications:
 - Host https://www.youtube.com/*: To read the channel list and click Unsubscribe on youtube.com/feed/channels only. No other site is accessed.
 
 Data collection: NONE. No personal data, no browsing history, no analytics, no tracking, no ads.
-Privacy policy URL: [YOUR PRIVACY URL HERE]
+Privacy policy URL: https://abdulahirani.github.io/youtube-bulk-unsubscribe/privacy-policy.html
 Support email: [YOUR EMAIL HERE]
 
 Screenshots (in assets/): screenshot-1-popup.png to screenshot-5-free.png — all 1280x800

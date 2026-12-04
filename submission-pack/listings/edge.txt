@@ -1,0 +1,19 @@
+MICROSOFT EDGE ADD-ONS — paste-ready
+Dashboard: Partner Center > Microsoft Edge Add-ons | Fee: Free | Review: up to 7 business days
+Zip to upload: youtube-bulk-unsubscribe-chrome-edge-v1.0.0.zip  (SAME zip as Chrome)
+
+IMPORTANT: Remove the word "Chrome" from name/description. Use the text below — it has no "Chrome" word.
+
+Display name: YouTube Bulk Unsubscribe
+Category: Productivity
+Language: English
+
+Short description (200 max):
+Unsubscribe from many YouTube channels at once — tick, Start, done one by one.
+
+Full description: SAME as chrome.txt full description above.
+
+Single purpose, permissions, data collection: SAME as chrome.txt.
+Privacy policy URL: [YOUR PRIVACY URL HERE]
+Support email: [YOUR EMAIL HERE]
+Screenshots: same 5 files, 1280x800 (Edge also accepts 640x480, up to 6)

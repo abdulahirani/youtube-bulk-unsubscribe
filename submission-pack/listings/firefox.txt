@@ -1,0 +1,21 @@
+FIREFOX ADD-ONS (AMO) — paste-ready
+Dashboard: addons.mozilla.org Developer Hub | Fee: Free | Review: up to 24 hours (manual longer)
+Zip to upload: youtube-bulk-unsubscribe-firefox-v1.0.0.zip  (DIFFERENT manifest — do NOT upload the Chrome zip)
+
+What is different in this zip (only the manifest):
+- background: scripts ["background.js"] (Firefox reads scripts, Chrome reads service_worker)
+- browser_specific_settings.gecko.id: youtube-bulk-unsubscribe@freetoolhub.app — NEVER change after first upload
+- strict_min_version: 142.0
+- data_collection_permissions: required ["none"]
+Code files are identical. chrome.* APIs work in Firefox.
+
+Before upload run: npx addons-linter@latest <firefox zip/folder> — must be zero errors.
+
+Display name: YouTube Bulk Unsubscribe
+Summary (250 max): Unsubscribe from many YouTube channels at once — tick, Start, done one by one, with a safe delay.
+Full description: SAME as chrome.txt full description above.
+Category: Productivity
+Data collection: None — declare "none" in data_collection_permissions.
+Privacy policy URL: [YOUR PRIVACY URL HERE]
+Support email: [YOUR EMAIL HERE]
+Screenshots: same 5 files, 1280x800 recommended.

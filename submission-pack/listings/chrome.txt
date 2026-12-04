@@ -1,0 +1,46 @@
+CHROME WEB STORE — paste-ready
+Dashboard: chrome.google.com/webstore/devconsole | Fee: $5 one-time | Review: a few days
+Zip to upload: youtube-bulk-unsubscribe-chrome-edge-v1.0.0.zip
+
+Display name: YouTube Bulk Unsubscribe
+Category: Productivity
+Language: English
+
+Short description (132 max):
+Unsubscribe from many YouTube channels at once — tick, Start, done one by one.
+
+Full description:
+Clean up your YouTube subscriptions in minutes — without unsubscribing one by one.
+
+YouTube Bulk Unsubscribe works on your Subscriptions page (youtube.com/feed/channels):
+1. Open the Subscriptions page
+2. Scan Channels — or Scroll & Load All if you have many subscriptions
+3. Tick the channels you want to remove
+4. Click Start — it clicks Subscribed → Unsubscribe one by one, with a safe delay
+
+Features:
+- Bulk unsubscribe with checkboxes — Select All / Deselect All
+- Scroll & Load All to load your full subscription list
+- Safe delay between unsubscribes (2 / 3 / 5 / 8 sec, default 3 sec)
+- Batch limit (10 / 25 / 50 / 100 / All selected) and Stop button
+- Live progress bar, success / failed count, and a log
+
+Free, no account, no server. Your channel list never leaves your browser.
+
+Important: this clicks the same buttons you would click yourself — it is not the official YouTube API. Keep the YouTube tab open while it runs, and test with 2–3 channels first. Unsubscribing very fast can make YouTube temporarily pause the action, so use the 3-second delay and run in batches.
+
+Single purpose:
+To unsubscribe from multiple YouTube channels from the user's Subscriptions page, one by one.
+
+Permission justifications:
+- activeTab, tabs: To find the user's open YouTube Subscriptions tab and send it the scan / unsubscribe commands.
+- storage: To remember the user's delay and batch-limit settings and the last scanned channel list on their own device only. Nothing leaves the browser.
+- Host https://www.youtube.com/*: To read the channel list and click Unsubscribe on youtube.com/feed/channels only. No other site is accessed.
+
+Data collection: NONE. No personal data, no browsing history, no analytics, no tracking, no ads.
+Privacy policy URL: [YOUR PRIVACY URL HERE]
+Support email: [YOUR EMAIL HERE]
+
+Screenshots (in assets/): screenshot-1-popup.png to screenshot-5-free.png — all 1280x800
+Store icon: icons/icon128.png (128x128)
+Promo tiles: promo-440x280.png, promo-920x680.png, promo-1400x560.png

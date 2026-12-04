@@ -1,0 +1,40 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { width: 380px; max-height: 600px; overflow-y: auto; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 13px; color: #0f0f0f; background: #fff; padding: 14px; }
+.header { display: flex; gap: 10px; align-items: center; margin-bottom: 10px; }
+.logo { font-size: 28px; }
+h1 { font-size: 16px; line-height: 1.2; }
+.header p { font-size: 12px; color: #606060; margin-top: 2px; }
+.warning { background: #fff3cd; border: 1px solid #ffe69c; border-radius: 8px; padding: 9px 10px; font-size: 12px; line-height: 1.45; margin-bottom: 12px; }
+.step { font-weight: 700; margin: 12px 0 6px; font-size: 13px; }
+.num { display: inline-flex; width: 20px; height: 20px; border-radius: 50%; background: #ff0000; color: #fff; align-items: center; justify-content: center; font-size: 11px; margin-right: 5px; }
+.btn { width: 100%; padding: 9px 10px; border: 1px solid #ddd; border-radius: 20px; background: #f2f2f2; cursor: pointer; font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+.btn:hover:not(:disabled) { background: #e5e5e5; }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+.btn.primary { background: #ff0000; color: #fff; border-color: #ff0000; }
+.btn.primary:hover:not(:disabled) { background: #cc0000; }
+.btn.danger { background: #ff0000; color: #fff; border-color: #ff0000; }
+.btn.danger:hover:not(:disabled) { background: #cc0000; }
+.btn.small { width: auto; padding: 6px 10px; font-size: 12px; }
+.row { display: flex; gap: 6px; align-items: center; }
+.row .btn { flex: 1; }
+.hint { font-size: 12px; color: #606060; margin: 4px 0; line-height: 1.4; }
+.count { font-size: 12px; color: #606060; margin-left: auto; white-space: nowrap; }
+.setting { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; margin: 6px 0; }
+.setting select { padding: 5px; border-radius: 6px; border: 1px solid #ddd; }
+.progress-wrap { margin: 8px 0; }
+.progress-bar { height: 8px; background: #eee; border-radius: 4px; overflow: hidden; }
+#progressFill { height: 100%; width: 0%; background: #ff0000; transition: width .3s; }
+#progressText { font-size: 12px; color: #606060; margin-top: 4px; }
+.channel-list { max-height: 220px; overflow-y: auto; border: 1px solid #eee; border-radius: 8px; margin-top: 8px; }
+.channel-list:empty { display: none; }
+.channel { display: flex; align-items: center; gap: 8px; padding: 7px 9px; border-bottom: 1px solid #f2f2f2; }
+.channel:last-child { border-bottom: none; }
+.channel img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; background: #eee; }
+.channel .name { flex: 1; min-width: 0; }
+.channel .name b { display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.channel .name span { font-size: 11px; color: #606060; }
+.channel.done { opacity: .55; }
+.channel.done .name b::after { content: " ✓ unsubscribed"; color: #067d0b; font-size: 11px; }
+.channel.failed .name b::after { content: " ✗ failed"; color: #c00; font-size: 11px; }
+.log { font-size: 11px; color: #606060; line-height: 1.5; margin-top: 8px; max-height: 90px; overflow-y: auto; white-space: pre-wrap; }
+.footer { font-size: 11px; color: #909090; text-align: center; margin-top: 10px; line-height: 1.4; }

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube Bulk Unsubscribe</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <div class="logo">▶️</div>
+    <div>
+      <h1>YouTube Bulk Unsubscribe</h1>
+      <p>Select channels, Start — one by one, safely.</p>
+    </div>
+  </div>
+
+  <div class="warning">
+    ⚠️ <b>First test with 2–3 channels only.</b><br>
+    Keep the YouTube tab open while it runs. Too fast = YouTube may temporarily block. Use 3 sec delay.
+  </div>
+
+  <div class="steps">
+    <div class="step"><span class="num">1</span> Open YouTube Subscriptions page</div>
+    <button id="openBtn" class="btn primary">Open Subscriptions Page</button>
+
+    <div class="step"><span class="num">2</span> Load all channels on that page</div>
+    <div class="row">
+      <button id="scanBtn" class="btn">🔍 Scan Channels</button>
+      <button id="loadAllBtn" class="btn">⬇️ Scroll &amp; Load All</button>
+    </div>
+    <p class="hint" id="status">Status: Ready. Go to youtube.com/feed/channels first.</p>
+
+    <div class="step"><span class="num">3</span> Select, then Start</div>
+    <div class="row">
+      <button id="selectAllBtn" class="btn small">Select All</button>
+      <button id="deselectBtn" class="btn small">Deselect All</button>
+      <span id="countLabel" class="count">0 channels • 0 selected</span>
+    </div>
+
+    <label class="setting">
+      Delay between unsubscribes:
+      <select id="delaySelect">
+        <option value="2000">2 sec — fast (risky)</option>
+        <option value="3000" selected>3 sec — recommended</option>
+        <option value="5000">5 sec — safe</option>
+        <option value="8000">8 sec — safest</option>
+      </select>
+    </label>
+    <label class="setting">
+      Stop after:
+      <select id="limitSelect">
+        <option value="10">10 channels</option>
+        <option value="25">25 channels</option>
+        <option value="50" selected>50 channels</option>
+        <option value="100">100 channels</option>
+        <option value="9999">All selected</option>
+      </select>
+    </label>
+
+    <div class="row">
+      <button id="startBtn" class="btn danger" disabled>▶ Start Unsubscribe</button>
+      <button id="stopBtn" class="btn" disabled>⏹ Stop</button>
+    </div>
+
+    <div class="progress-wrap" id="progressWrap" hidden>
+      <div class="progress-bar"><div id="progressFill"></div></div>
+      <p id="progressText">0 / 0 done</p>
+    </div>
+  </div>
+
+  <div id="channelList" class="channel-list"></div>
+  <div id="log" class="log"></div>
+
+  <p class="footer">Free • No server • No data sent anywhere • Works only on youtube.com/feed/channels</p>
+  <script src="popup.js"></script>
+</body>
+</html>

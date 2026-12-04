@@ -1,0 +1,13 @@
+OPERA ADD-ONS — paste-ready
+Dashboard: Opera Add-ons developer page | Fee: Free | Review: a few days
+Zip to upload: youtube-bulk-unsubscribe-opera-v1.0.0.zip  (copy of the Chrome zip)
+
+Display name: YouTube Bulk Unsubscribe
+Category: Productivity
+Short + Full description: SAME as chrome.txt
+Single purpose, permissions, data collection: SAME as chrome.txt
+Privacy policy URL: [YOUR PRIVACY URL HERE]
+Support email: [YOUR EMAIL HERE]
+Screenshots: same 5 files, 1280x800
+
+Note: Brave / Vivaldi / Arc users install from the Chrome Web Store — no separate submission needed.
